@@ -11,10 +11,12 @@ services:
       - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/shareit
       - SPRING_DATASOURCE_USERNAME=shareit
       - SPRING_DATASOURCE_PASSWORD=shareit
+      - TZ=Europe/Berlin
+      - JAVA_OPTS=-Duser.timezone=Europe/Berlin
 
   db:
     image: postgres:16.1
-    container_name: postgres
+    container_name: postgres1
     ports:
       - "6541:5432"
     environment:
