@@ -2,6 +2,7 @@
 
 ShareIt is a backend service for lending and borrowing items.
 It was developed as part of Yandex Practicum’s Java Developer course and reviewed by a course reviewer.
+It follows the requirements of the course assignment.
 Postman tests are developed by course management team.
 
 ## Current status
